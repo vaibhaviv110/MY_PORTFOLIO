@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num = 12345;
+        let reverse = 0;
+
+        while (num > 0) {
+            let digit = num % 10;
+            reverse = (reverse * 10) + digit;
+            num = Math.floor(num / 10);
+        }
+
+        document.write("Reversed Number is: " + reverse);
+    </script>
+    <hr>
+    <h1>
+        CODE
+    </h1>
+    <pre>
+    let num = 12345;
+    let reverse = 0;
+
+    while (num > 0) {
+        let digit = num % 10;
+        reverse = (reverse * 10) + digit;
+        num = Math.floor(num / 10);
+    }
+
+    document.write("Reversed Number is: " + reverse);
+</pre>
+</body>
+
+</html>
