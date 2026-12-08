@@ -141,6 +141,91 @@
             transform: translateY(-5px);
             box-shadow: 0 0 15px #0d6efd;
         }
+
+
+        /* ============ MILKCARE FEATURED PROJECT ============ */
+
+        .milkcare-section {
+            background: linear-gradient(135deg, #17243d, #243b60);
+            padding: 70px 0 !important;
+        }
+
+        .milkcare-section h1 {
+            color: white;
+            font-size: 38px;
+        }
+
+        .milkcare-section h1 span {
+            color: #4da6ff;
+        }
+
+        .milkcare-label {
+            background: rgba(13, 110, 253, 0.18);
+            color: #66b5ff;
+            padding: 9px 18px;
+            border-radius: 5px;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .milkcare-card {
+            background: rgba(8, 24, 49, 0.65);
+            border: 1px solid rgba(77, 166, 255, 0.4);
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+            transition: 0.3s ease;
+        }
+
+        .milkcare-card:hover {
+            transform: translateY(-6px);
+            border-color: #4da6ff;
+            box-shadow: 0 12px 35px rgba(13, 110, 253, 0.2);
+        }
+
+        .milkcare-image {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid #45658d;
+        }
+
+        .milkcare-number {
+            color: #66b5ff;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        .milkcare-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .milkcare-tech span {
+            background: rgba(13, 110, 253, 0.15);
+            border: 1px solid #316db5;
+            color: #b9d9ff;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        @media(max-width: 768px) {
+            .milkcare-section h1 {
+                font-size: 29px;
+            }
+
+            .milkcare-image {
+                height: 230px;
+            }
+
+            .milkcare-card {
+                padding: 15px !important;
+            }
+        }
     </style>
 
 </head>
@@ -203,6 +288,7 @@
     </header>
 
     <br><br>
+    <!-- home section -->
     <div class="container p-3 mt-3" id="home">
         <div class="row align-items-center min-vh-50">
             <div class="col-12 col-lg-6 text-center text-lg-start">
@@ -238,6 +324,7 @@
                 </div>
 
             </div>
+            <!-- image -->
             <br>
             <div class="col-12 col-lg-6 text-center mt-5 mt-lg-0 ">
                 <img src="./images/profile.png" alt="Vaibhavi" class="img img-fluid rounded-4 mt-4"
@@ -246,33 +333,22 @@
         </div>
     </div>
     <br><br>
-
-
-
-
-
     <!-- ================= ABOUT SECTION ================= -->
 
     <section id="about" class="py-3" style="background:linear-gradient(135deg,#212d45,#1e365c);">
-
         <div class="container">
-
             <!-- Heading -->
             <div class="text-center mb-5">
                 <h1 class="fw-bold">
                     <span class="text-primary">About</span> Me
                 </h1>
-
                 <p class="text-light opacity-75">
                     Get to know more about me, my education and my skills.
                 </p>
             </div>
-
             <div class="row align-items-center g-5 ">
-
                 <!-- Simple Card -->
                 <div class="col-12 col-lg-5">
-
                     <div class="card border-0 shadow-lg mx-auto " style="
                         max-width:380px;
                         background:#11294d;
@@ -280,22 +356,16 @@
                         box-shadow: 0 15px 50px rgba(123, 198, 245, 0.4);
                         border:1px solid rgba(13,110,253,0.5) !important;
                     ">
-
                         <div class="card-body text-center p-4 p-md-5">
-
                             <div class="mb-4">
                                 <i class="fa-solid fa-laptop-code text-primary" style="font-size:70px;"></i>
                             </div>
-
                             <h3 class="text-light fw-bold">
                                 Full Stack Developer
                             </h3>
-
                             <p class="text-light  mt-3 text-primary opacity-75 fw-bold">
                                 BCA Student & Aspiring Full Stack Developer
                             </p>
-
-
                             <div class="mt-4">
                                 <i class="fa-solid fa-code text-primary me-2"></i>
                                 <span class="text-light opacity-75">
@@ -304,10 +374,7 @@
                             </div>
                         </div>
                     </div>
-
                 </div>
-
-
                 <!-- About Content -->
                 <div class="col-12 col-lg-7">
 
@@ -321,32 +388,26 @@
                         knowledge through practical projects. My goal is to
                         become a skilled Full Stack Developer and build useful
                         and professional web applications.
-
                     </p>
 
                     <!-- Information -->
                     <div class="mt-4 text-light">
-
                         <p>
                             <i class="fa-solid fa-graduation-cap text-primary me-2"></i>
                             <strong>Education:</strong>
                             Bachelor of Computer Applications (BCA)
                         </p>
-
                         <p>
                             <i class="fa-solid fa-code text-primary me-2"></i>
                             <strong>Role:</strong>
                             Aspiring Full Stack Developer
                         </p>
-
                         <p>
                             <i class="fa-solid fa-laptop-code text-primary me-2"></i>
                             <strong>Focus:</strong>
                             Web Development & UI Design
                         </p>
-
                     </div>
-
 
                     <!-- Skills -->
                     <h5 class="fw-bold text-light mt-4">
@@ -354,72 +415,123 @@
                     </h5>
 
                     <div class="d-flex flex-wrap gap-2 mt-3">
-
                         <span class="px-3 py-2 rounded-pill text-light sbtn" style="border:1px solid #0d6efd;">
                             HTML
                         </span>
-
                         <span class="px-3 py-2 rounded-pill text-light sbtn" style="border:1px solid #0d6efd;">
                             CSS
                         </span>
-
                         <span class="px-3 py-2 rounded-pill text-light sbtn" style="border:1px solid #0d6efd;">
                             Bootstrap
                         </span>
-
                         <span class="px-3 py-2 rounded-pill text-light sbtn" style="border:1px solid #0d6efd;">
                             C
                         </span>
-
                         <span class="px-3 py-2 rounded-pill text-light sbtn" style="border:1px solid #0d6efd;">
                             C++
                         </span>
-
                         <span class="px-3 py-2 rounded-pill text-light sbtn sbtn" style="border:1px solid #0d6efd;">
                             JavaScript
                         </span>
-
                     </div>
                     <h4 class="text-white mt-4">
-
                         <i class="fa-solid fa-bullseye me-2" style="color:#168cff;"></i>
-
                         Career Goal
-
                     </h4>
 
-
                     <p style="color:#b8c7d9;">
-
                         My career goal is to become a professional
                         Full Stack Developer with strong skills in
                         frontend and backend development. I aim to
                         build responsive, secure and user-friendly
                         web applications while continuously learning
                         new technologies.
-
                     </p>
-
-
-                    <!-- Button -->
-                    <div class="d-flex gap-4">
-
-                        <button type="button" class="btn btn-primary" href="#contact">Contact Me</button>
-                    </div>
-
                 </div>
-
             </div>
         </div>
     </section>
     <br><br>
 
 
+    <!-- ================= MILKCARE FEATURED PROJECT ================= -->
+
+    <section id="featured-project" class="milkcare-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="milkcare-label">FEATURED PROJECT</span>
+                <h1 class="fw-bold mt-3">
+                    My Latest <span>Project</span>
+                </h1>
+                <p class="text-light">
+                    A Full Stack Application Developed Using MERN Technologies
+                </p>
+            </div>
+            <div class="milkcare-card row align-items-center g-4 p-3 p-md-4">
+                <!-- Project Image -->
+                <div class="col-12 col-lg-6">
+                    <img src="./images/project.png" class="img-fluid milkcare-image" alt="MilkCare Project Dashboard">
+                </div>
+                <!-- Project Details -->
+                <div class="col-12 col-lg-6">
+                    <span class="milkcare-number">01 / FEATURED</span>
+                    <h2 class="fw-bold mt-3">
+                        MilkCare
+                    </h2>
+                    <h5 class="text-info mb-3">
+                        Smart Milk Management System
+                    </h5>
+                    <p class="text-light">
+                        MilkCare is a full stack dairy management
+                        application designed to manage customers,
+                        daily morning and evening milk records,
+                        monthly bills and payments.
+                    </p>
+                    <h6 class="fw-bold mt-4">Key Features</h6>
+                    <ul class="text-light">
+                        <li>Admin and Customer Authentication</li>
+                        <li>Daily Morning & Evening Milk Records</li>
+                        <li>Customer Management</li>
+                        <li>Monthly Bill Generation</li>
+                        <li>Payment Management</li>
+                        <li>Customer Dashboard</li>
+                    </ul>
+                    <div class="milkcare-tech mt-3">
+                        <span class="px-3 py-2 rounded-2 text-light sbtn" style="border:1px solid #0d6efd;">
+                            MongoDB
+                        </span>
+                        <span class="px-3 py-2 rounded-2 text-light sbtn" style="border:1px solid #0d6efd;">
+                            Express.js
+                        </span>
+                        <span class="px-3 py-2 rounded-2 text-light sbtn" style="border:1px solid #0d6efd;">
+                            React.js
+                        </span>
+                        <span class="px-3 py-2 rounded-2 text-light sbtn" style="border:1px solid #0d6efd;">
+                            Node.js
+                        </span>
+                        <span class="px-3 py-2 rounded-2 text-light sbtn" style="border:1px solid #0d6efd;">
+                            JWT
+                        </span>
+                        <span class="px-3 py-2 rounded-2 text-light sbtn sbtn" style="border:1px solid #0d6efd;">
+                            React Router
+                        </span>
+                    </div>
+                    <div class="mt-4">
+                        <a href="https://milk-management-system-gules.vercel.app" target="_blank" class="btn btn-primary px-4">
+                            View Live Project ↗
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- My Projects -->
 
     <div class="container" id="skills">
         <div>
             <h1 class="text-center fw-bold">
+                <br>
                 MY All Projects
             </h1>
         </div> <br>
@@ -527,12 +639,11 @@
                             JavaScript is a programming language used to create interactive and dynamic websites. It
                             helps add functionality and improve user experience.</p>
                         <a href="./JavaScript/Javascript.html" class="btn btn-primary" target="_blank">View All
-                             Programms</a>
+                            Programms</a>
                     </div>
                 </div>
 
             </div>
-
             <!-- React Js -->
             <div class="col-12 col-md-6 col-lg-4 mt-4">
 
@@ -543,7 +654,7 @@
                         <p class="card-text">React JS is a JavaScript library used to build interactive and dynamic user
                             interfaces. It helps create fast and reusable web applications.</p>
                         <a href="./Reactjs/index.html" class="btn btn-primary" target="_blank">View All
-                           Projects</a>
+                            Projects</a>
                     </div>
                 </div>
 
@@ -562,8 +673,6 @@
                 </div>
 
             </div>
-
-
             <!-- Videos part C++ -->
             <div class="col-12 col-md-6 col-lg-4 mt-4">
                 <div class="card p-2">

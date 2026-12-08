@@ -162,7 +162,7 @@ public:
 
 // Derived Class 3: Fixed Deposit Account
 class FixedDepositAccount : public BankAccount
-{
+ {
 private:
     int term;
 
@@ -216,7 +216,7 @@ int main()
         cout << "\n9. Exit";
         cout << "\nEnter your choice: ";
         cin >> choice;
-
+ 
 
         switch(choice)
         {
