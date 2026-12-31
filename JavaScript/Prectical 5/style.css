@@ -1,0 +1,135 @@
+body {
+    background: linear-gradient(90deg, lightblue, rgb(206, 164, 236), lightpink,lightpink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.quiz-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    color: #438cda;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    margin-top: 0;
+}
+
+h2 {
+    color: #333;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    color: #444;
+}
+
+button {
+    background-color: #438cda;
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.hidden {
+    display: none;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+#timer {
+    color: red;
+}
+
+#question {
+    margin: 25px 0;
+}
+
+.option-btn {
+    display: block;
+    width: 100%;
+    background-color: #eaf0fa;
+    color: #333;
+    text-align: left;
+    border: 1px solid #c8c6ed;
+    margin: 10px 0;
+}
+
+.result-box {
+    background-color: #f7f0ff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+#finalScore,
+#percentage {
+    color: #438cda;
+}
+
+#highScore {
+    margin-top: 20px;
+    color: #438cda;
+    font-weight: bold;
+}
+
+.option-btn:disabled {
+    background-color: #ccc;
+    color: #333;
+    cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .quiz-info {
+        font-size: 14px;
+    }
+}

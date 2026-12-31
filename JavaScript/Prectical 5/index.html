@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="quiz-container">
+            <h1>QuizMaster</h1>
+            <p class="subtitle">Test Your Knowledge!</p>
+            
+            <section id="startSection">
+                <h2>Choose Your Category</h2>
+                <select id="category">
+                    <option value="javascript">JavaScript</option>
+                    <option value="gk">General Knowledge</option>
+                    <option value="html">HTML</option>
+                </select>
+                <button id="startBtn">Start Quiz</button>
+                
+            </section>
+
+            <!-- Quiz part -->
+            <section id="quizSection" class="hidden">
+                <p id="questionNumber">Question 1/10</p>
+                <h3 id="timer">Time: 15s</h3>
+                <h2 id="question">Question appears here</h2>
+                <div id="optionsContainer"></div>
+                <button id="nextBtn">Next Question</button>
+            </section>
+
+           
+            <section id="resultSection" class="hidden">
+                <h2>Quiz Completed!</h2>
+                <div class="result-box">
+                    <p>Total Questions: <span id="totalQuestions">0</span></p>
+                    <p>Correct Answers: <span id="correctAnswers">0</span></p>
+                    <p>Wrong Answers: <span id="wrongAnswers">0</span></p>
+                    <h2 id="finalScore">Score: 0</h2>
+                    <h3 id="percentage">0%</h3>
+                </div>
+                <button id="restartBtn">Play Again</button>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
